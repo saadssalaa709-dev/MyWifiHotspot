@@ -1,0 +1,14 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.mywifi.hotspot'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.mywifi.hotspot"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
